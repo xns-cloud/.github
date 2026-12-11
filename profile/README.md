@@ -3,12 +3,15 @@
 S3-compatible distributed storage. It speaks the S3 API, so existing S3 tooling works against it
 unchanged — more at [xns.tech](https://xns.tech).
 
+Two plans: $6 per TB per month for backups and archives, or $12 per TB per month for data you read
+often, such as AI agents. See [pricing](https://xns.tech/pricing).
+
 | Repository | What it is | Install / use | Source of truth |
 |------------|------------|---------------|-----------------|
 | [relayer-mcp](https://github.com/xns-cloud/relayer-mcp) | MCP server for XNS S3-compatible storage — agent-driven Relayer install & management. | `npx @xns-cloud/relayer-mcp` | [GitLab](https://gitlab.com/scpcorp/relayer-mcp) |
-| [langchain-xns](https://github.com/xns-cloud/langchain-xns) | LangChain integration for XNS S3-compatible storage — document loaders and a ByteStore with $0 egress. | `pip install langchain-xns` | here |
-| [xns-ai-cookbooks](https://github.com/xns-cloud/xns-ai-cookbooks) | Working recipes for AI pipelines on XNS — S3-compatible storage, zero egress. | clone and run | here |
-| [relayer-quickstart](https://github.com/xns-cloud/relayer-quickstart) | Quick-start for XNS Relayer — self-hosted S3-compatible storage, $0 egress. Docker Compose + setup. | `docker compose up` | [GitLab](https://gitlab.com/scpcorp/relayer-quickstart) |
+| [langchain-xns](https://github.com/xns-cloud/langchain-xns) | LangChain integration for XNS S3-compatible storage — document loaders and a ByteStore. | `pip install langchain-xns` | here |
+| [xns-ai-cookbooks](https://github.com/xns-cloud/xns-ai-cookbooks) | Working recipes for AI pipelines on XNS S3-compatible storage. | clone and run | here |
+| [relayer-quickstart](https://github.com/xns-cloud/relayer-quickstart) | Quick-start for XNS Relayer — self-hosted S3-compatible storage. Docker Compose + setup. | `docker compose up` | [GitLab](https://gitlab.com/scpcorp/relayer-quickstart) |
 | [xns-s5cmd](https://github.com/xns-cloud/xns-s5cmd) | Parallel S3 CLI for XNS S3-compatible storage — s5cmd fork. | see the repo README | [GitLab](https://gitlab.com/scpcorp/xns-s5cmd) |
 
 ## Cookbook recipes
