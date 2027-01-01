@@ -18,7 +18,7 @@ Two ways to set it up from an AI assistant:
 | Repository | What it is | Install / use | Source of truth |
 |------------|------------|---------------|-----------------|
 | [relayer-mcp](https://github.com/xns-cloud/relayer-mcp) | XNS Relayer MCP: lets an AI agent set up, run and use XNS, S3-compatible cloud storage for AI agents. | `npx @xns-cloud/relayer-mcp` | [GitLab](https://gitlab.com/scpcorp/relayer-mcp) |
-| [xns-storage-plugin](https://github.com/xns-cloud/xns-storage-plugin) | S3-compatible cloud object storage from XNS: the $6 plan or the $12 plan, per TB per month. Set up and managed by your AI assistant. | `/plugin marketplace add xns-cloud/xns-storage-plugin` | [GitLab](https://gitlab.com/scpcorp/xns-storage-plugin) |
+| [xns-plugin](https://github.com/xns-cloud/xns-plugin) | Claude Code plugins for XNS, S3-compatible cloud storage for AI agents. Installs the XNS Relayer MCP. | `claude plugin marketplace add xns-cloud/xns-plugin`<br>`claude plugin install xns-relayer@xns` | here |
 | [langchain-xns](https://github.com/xns-cloud/langchain-xns) | LangChain document loaders and byte store for XNS, S3-compatible cloud storage for AI agents. On XNS Flow, every read is free. | `pip install langchain-xns` | here |
 | [xns-ai-cookbooks](https://github.com/xns-cloud/xns-ai-cookbooks) | Working recipes for AI pipelines on XNS, S3-compatible cloud storage for AI agents. On XNS Flow, every read is free. | clone and run | here |
 | [relayer-quickstart](https://github.com/xns-cloud/relayer-quickstart) | Quick start for XNS, S3-compatible cloud storage for AI and agentic systems. Runs the Relayer with Docker Compose. | `docker compose up` | [GitLab](https://gitlab.com/scpcorp/relayer-quickstart) |
